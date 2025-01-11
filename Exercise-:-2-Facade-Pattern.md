@@ -22,7 +22,7 @@ public class AddToCartFacade extends BasePage {
         return productDetailPage.goToCart();
     }
 }
-
+```
 
 ## Step 2: Create a Test Class to Validate the Facade
 
